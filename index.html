@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <script>
+      (function() {
+        try {
+          var originalFetch = window.fetch;
+          if (originalFetch) {
+            var currentFetch = originalFetch;
+            Object.defineProperty(window, 'fetch', {
+              get: function() { return currentFetch; },
+              set: function(v) { currentFetch = v; },
+              configurable: true,
+              enumerable: true
+            });
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expert Marketing Hub | Data-Driven Digital Marketing Agency</title>
+    <meta name="description" content="Expert Marketing Hub helps small businesses, e-commerce, and startups generate high-quality leads and maximize ROI with Google Ads, Meta Ads, SEO, and CRO." />
+    <meta name="keywords" content="Digital Marketing Agency, Google Ads Agency, Meta Ads, SEO Services, Conversion Rate Optimization, GA4 Tracking" />
+    <meta property="og:title" content="Expert Marketing Hub | Premium Digital Marketing Agency" />
+    <meta property="og:description" content="Data-driven marketing strategies that deliver measurable growth and ROI." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- JSON-LD Structured Data for Local Business / Agency -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DigitalMarketingAgency",
+      "name": "Expert Marketing Hub",
+      "description": "Data-Driven Digital Marketing Agency specializing in PPC, Meta Ads, SEO, CRO, and GA4 Tracking.",
+      "url": "https://expertmarketinghub.com",
+      "telephone": "+1-800-555-0199",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Innovation Way, Suite 400",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78701",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "194"
+      }
+    }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] dark:bg-[#0B0F17] text-[#111827] dark:text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

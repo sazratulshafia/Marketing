@@ -1,0 +1,6 @@
+{
+  "name": "Expert Marketing Hub",
+  "description": "Premium Digital Marketing Agency website for lead generation, SEO, Google Ads, Meta Ads, and ROI scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
